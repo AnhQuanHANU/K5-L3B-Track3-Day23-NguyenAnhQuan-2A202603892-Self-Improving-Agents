@@ -18,3 +18,4 @@
 
    - **Held-out so với val:** **CHƯA ĐO** (giảng viên đo sau freeze).
    - **Khai báo dùng AI:** Có sử dụng trợ lý AI (Antigravity) để đọc hướng dẫn/hợp đồng lab, hỗ trợ viết mã cho 5 tệp được phép sửa trong `starter/` (`analyze.py`, `guard.py`, `propose.py`, `gate.py`, `registry.py`), và hỗ trợ trình bày `REPORT.md`, `REFLECTION.md`. Cách tự kiểm: chạy đầy đủ các bộ kiểm thử từng mốc (`pytest tests/test_cp1_analyze.py` đến `test_cp5_registry.py`), chạy `python run.py check CP1..CP5`, `python run.py submit-check`, `python evaluate.py`, và đối chiếu trực tiếp toàn bộ số liệu báo cáo với `results/gate_report.json` và `git log`.
+
