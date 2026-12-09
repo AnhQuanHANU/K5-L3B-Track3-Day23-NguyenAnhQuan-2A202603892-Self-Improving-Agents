@@ -1,0 +1,110 @@
+{
+  "base_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "cand_hash": "362818b67501cb434c4d119efd4f068b0b1195f46e75c7311302b198507732a5",
+  "decision": "REJECT",
+  "exit_code": 1,
+  "lock_hash": "0a4162dae5e72032386108121dcc824835363394f81b18dd2cb77cd37429980a",
+  "prereg_hash": "325511521e2b1ec9b3472b778a6a6a19120b09e591216609f541044f400c9aa8",
+  "reasons": [
+    "Số bài hồi quy c=4 > ngưỡng tối đa 2",
+    "Hồi quy trên nhóm protected c_protected=2 > ngưỡng 0"
+  ],
+  "stats": {
+    "b": 9,
+    "base_tokens_per_task": 466.55,
+    "c": 4,
+    "c_protected": 2,
+    "cand_tokens_per_task": 523.55,
+    "ci_pp": [
+      -2.5,
+      27.5
+    ],
+    "critical": 0,
+    "delta_pp": 12.5,
+    "flips": [
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-09ac7d7dec"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-0cb759c88b"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-3877a78313"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": true,
+        "task_id": "val-chunk-89d0ae5397"
+      },
+      {
+        "direction": "c",
+        "family": "merge_config",
+        "protected": true,
+        "task_id": "val-merge-config-47b56aaf6e"
+      },
+      {
+        "direction": "b",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-ab1d9cd77f"
+      },
+      {
+        "direction": "b",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-9e8f1ddaab"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": true,
+        "task_id": "val-paginate-0e8af1df35"
+      },
+      {
+        "direction": "b",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-2f5a39369a"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-5fb5a41903"
+      },
+      {
+        "direction": "b",
+        "family": "parse_ts",
+        "protected": false,
+        "task_id": "val-parse-ts-8ddd7cdd5c"
+      },
+      {
+        "direction": "c",
+        "family": "parse_ts",
+        "protected": false,
+        "task_id": "val-parse-ts-dec8951ad8"
+      },
+      {
+        "direction": "b",
+        "family": "round_money",
+        "protected": false,
+        "task_id": "val-round-money-a9c0827bec"
+      }
+    ],
+    "n": 40,
+    "n00": 11,
+    "n11": 16,
+    "p_value": 0.266845703125,
+    "token_increase_pct": 12.21734004929804
+  }
+}
